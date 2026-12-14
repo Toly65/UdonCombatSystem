@@ -28,7 +28,12 @@ The Udon Combat System lets players:
 
 ## Gun Types
 
-**Arcade Gun** (`UCS_ArcadeGun`) — *stub, not yet functional.* Will be a simpler pick-up-and-shoot option with automatic reload.
+**Arcade Gun** (`UCS_ArcadeGun`) — pick up and shoot, with a single-stage reload and no physical magazine:
+- Desktop: press the reload key (default `Q`).
+- VR: optionally point the gun down, up, or either way for a moment (`VR Reload Gesture`).
+- Both: optionally reload by itself when empty (`Auto Reload`).
+
+Animation is just a fire cycle and a fire-to-empty pose (`IsFiring` trigger, `IsFiringLock` bool). Prefabs: `Prefabs/Guns/G17 Arcade setup.prefab` (one-handed) and `Prefabs/Guns/M4 Arcade setup.prefab` (two-handed).
 
 **Complex Gun** (`UCS_ComplexGun`) — Boneworks/Bonelab-style VR-physical reload. Players manually:
 - Eject the magazine from the gun.
@@ -55,6 +60,7 @@ Each Complex Gun supports one-handed (pistol) and two-handed (rifle) setups, wit
 - **Ammo inventory** — optional persistent ammo store keyed by magazine type. Magazines draw from and deposit back into shared inventory pools.
 - **Networking** — manual sync with network events for firing, chamber state, and hit effects. Works across all clients including late-joiners.
 - **Animator integration** — gun animator drives fire cycles, slide position, bullet visibility, and slide-lock state.
+- **Gun Animator Generator** — `Tools > UCS > Gun Animator Generator` builds the slide, charging handle, fire cycle and bullet layers on a gun's AnimatorController from your clips. No extra packages needed.
 - **Haptic feedback** — VR controller rumble on fire and reload.
 - **Desktop support** — desktop-friendly firing with head-aim alignment and auto-fire handling.
 - **Infinite ammo / infinite magazine** — toggle for testing or arcade-style gameplay.
@@ -73,7 +79,7 @@ UCS is built to be extended. The full class hierarchy:
 ```
 UCS_BaseGun                  (core firing, ammo, reload, fire modes)
   └── UCS_MagFedGun          (adds magazine size, refill, and feed logic)
-        ├── UCS_ArcadeGun    (stub — not yet functional)
+        ├── UCS_ArcadeGun    (single-stage reload: key, VR gesture or auto)
         └── UCS_ComplexGun   (physical mag socket + slide cycling)
 
 UCS_Hitbox                   (abstract — override HitEvent for custom damage receivers)
@@ -91,6 +97,10 @@ UCS_TwoHandedManager         (second-hand grip support)
 ```
 
 For full field-by-field detail, see the [Script Reference](https://github.com/Toly65/UdonCombatSystem/wiki/Home#script-reference) on the wiki.
+
+## License
+
+The code is [MIT licensed](LICENSE). Some models and audio are by other creators under CC BY, which requires credit: if you ship them in your world or project, credit the authors listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Notes
 

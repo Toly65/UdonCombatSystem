@@ -17,6 +17,7 @@ public class UCS_MagPickup : UdonSharpBehaviour
     private Transform leftHandGrip;
     private VRCPlayerApi cachedPickupOwner;
     private UCS_MagSocket lastSocketPulledFrom;
+    private bool bankingOnPickup;
     // manager responsibilities merged into UCS_Mag; no separate mag manager required
 
     // visuals are handled by `UCS_Mag` now
@@ -30,6 +31,9 @@ public class UCS_MagPickup : UdonSharpBehaviour
         if (magPickup != null)
         {
             leftHandGrip = magPickup.ExactGrip;
+            // VR lets go with the grip like the guns do (AutoDetect turns autohold on for an ExactGrip); desktop holds
+            VRCPlayerApi local = Networking.LocalPlayer;
+            if (local != null) magPickup.AutoHold = local.IsUserInVR() ? VRC_Pickup.AutoHoldMode.No : VRC_Pickup.AutoHoldMode.Yes;
         }
 
         UpdatePickupOwner();
@@ -86,8 +90,20 @@ public class UCS_MagPickup : UdonSharpBehaviour
         // VRCObjectSync is authoritative for the rigidbody and keeps forcing it non-kinematic. This
         // is the precise moment the child becomes ours and VRCObjectSync switches to local-authority
         // — re-apply the socketed physics now so it sticks (and is synced to remote clients).
-        if (player == null || player != Networking.LocalPlayer)
+        if (player == null)
         {
+            return;
+        }
+
+        if (player != Networking.LocalPlayer)
+        {
+            // Another player grabbed our belt's preview mag. Their OnPickup can't reach our belt
+            // (sourceBelt is local), so release it here or the belt never spawns a new one.
+            UCS_MagBelt belt = mag != null ? mag.GetSourceBelt() : null;
+            if (belt != null)
+            {
+                belt.OnPreviewMagTaken(mag);
+            }
             return;
         }
 
@@ -102,10 +118,22 @@ public class UCS_MagPickup : UdonSharpBehaviour
         bool isSocketed = socket != null && socket.GetCurrentMag() == mag;
         if (!isSocketed)
         {
+            // grabbed before ownership landed: the sync ignored the kinematic request, so repeat it
+            if (magPickup != null && magPickup.IsHeld)
+            {
+                SetHeldPhysics();
+            }
             return;
         }
 
         mag.ReassertSocketedPhysics();
+    }
+
+    private void SetHeldPhysics()
+    {
+        mag.SetPickupUseGravity(false);
+        mag.SetPickupKinematic(true);
+        mag.SetPickupDetectCollisions(true);
     }
 
     public override void PostLateUpdate()
@@ -137,6 +165,12 @@ public class UCS_MagPickup : UdonSharpBehaviour
 
     public override void OnPickup()
     {
+        bankingOnPickup = false;
+        if (TryBankOnDesktopPickup())
+        {
+            return;
+        }
+
         if (magPickup != null)
         {
             UseGripForHand(magPickup.currentHand == VRC_Pickup.PickupHand.Right);
@@ -164,10 +198,8 @@ public class UCS_MagPickup : UdonSharpBehaviour
             mag.SetHeld(true);
             mag.ClearReturnToPool();
 
-            // ensure pickup rigidbody behaves correctly when held
-            mag.SetPickupUseGravity(true);
-            mag.SetPickupKinematic(false);
-            mag.SetPickupDetectCollisions(true);
+            // a held pickup must not be simulated or it shakes in the hand; OnDrop puts physics back
+            SetHeldPhysics();
 
             UCS_MagBelt sourceBelt = mag.GetSourceBelt();
             if (sourceBelt != null)
@@ -186,6 +218,13 @@ public class UCS_MagPickup : UdonSharpBehaviour
 
     public override void OnDrop()
     {
+        // the forced drop from TryBankOnDesktopPickup; the mag is already back in its pool
+        if (bankingOnPickup)
+        {
+            bankingOnPickup = false;
+            return;
+        }
+
         if (TryReturnToSourcePoolOnDesktopDrop())
         {
             ApplyPickupState();
@@ -216,6 +255,29 @@ public class UCS_MagPickup : UdonSharpBehaviour
         }
 
         ApplyPickupState();
+    }
+
+    // Desktop players can't work a belt, so on maps that use an ammo inventory (the mag's pool has one) picking a loose
+    // mag up banks it: drop it first so the pickup can be disabled, then the pool takes it back and credits its rounds.
+    private bool TryBankOnDesktopPickup()
+    {
+        VRCPlayerApi local = Networking.LocalPlayer;
+        if (mag == null || magPickup == null || !Utilities.IsValid(local) || local.IsUserInVR() || mag.IsSocketed())
+        {
+            return false;
+        }
+
+        UCS_MagPool pool = magPool != null ? magPool : mag.GetMagPool();
+        if (pool == null || pool.GetAmmoInventory() == null)
+        {
+            return false;
+        }
+
+        bankingOnPickup = true; // OnDrop may fire inside Drop() or a frame later; either way it must skip its own return
+        magPickup.Drop();
+        lastSocketPulledFrom = null;
+        pool.ReturnMagToPool(mag);
+        return true;
     }
 
     private bool TryReturnToSourcePoolOnDesktopDrop()

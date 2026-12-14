@@ -10,6 +10,9 @@ public class UCS_DeathHandlerBase : UdonSharpBehaviour
     [SerializeField] protected bool pickRandomRespawn;
     [SerializeField] protected int specificRespawnIndex;
 
+    /// <summary>Player id of whoever landed the killing blow (-1 if none). Set by the health object right before HandlePlayerDeath.</summary>
+    [System.NonSerialized] public int lastKillerPlayerId = -1;
+
     // Override target set via SetRespawnTransform(); takes priority over the array
     private Transform overrideRespawnTransform;
 

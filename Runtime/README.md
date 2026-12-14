@@ -8,7 +8,7 @@ For support and updates, join the Discord: https://discord.gg/cvF8JEhrq7
 
 ## Gun types
 
-**Arcade Gun** — pick up and shoot. Reloads automatically, no physical interaction needed. Good for simple combat worlds or players new to the system.
+**Arcade Gun** — pick up and shoot. Desktop players press a reload key, VR players can point the gun down or up to reload, and either can have it reload by itself when empty. No physical magazine. Good for simple combat worlds or players new to the system. Prefabs: `G17 Arcade setup` (one-handed) and `M4 Arcade setup` (two-handed).
 
 **Complex Gun** — physical VR reload. Players manually eject and insert magazines and rack the slide. Prefabs are included for both one-handed (pistol-style) and two-handed (rifle-style) setups. The root of each gun prefab is where all the configurable variables live.
 

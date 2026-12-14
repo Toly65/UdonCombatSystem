@@ -242,8 +242,7 @@ MonoBehaviour:
       Entry: 1
       Data: Shown on spawn menu tiles and on the stow HUD (the pool passes it to
         its items' StowableManager). Left empty it is baked automatically before
-        play mode or a build, or bake it now with the context menu > Bake Preview
-        Icon.
+        play mode or a build, or bake it now with the Bake Icon button below.
     - Name: 
       Entry: 8
       Data: 

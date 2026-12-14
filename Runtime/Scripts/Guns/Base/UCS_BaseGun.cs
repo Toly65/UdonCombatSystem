@@ -728,6 +728,9 @@ public class UCS_BaseGun : UdonSharpBehaviour
             //play muzzle flash
             if(MuzzleFlashParticleSystem != null)
             {
+                // Play() is a no-op on a system that is still playing, so a flash longer than the
+                // fire interval swallows the next shot's flash. Stop first so every shot restarts it.
+                MuzzleFlashParticleSystem.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
                 MuzzleFlashParticleSystem.Play();
             }
 
@@ -738,7 +741,8 @@ public class UCS_BaseGun : UdonSharpBehaviour
             }
 
             //haptic feedback (guard)
-            if(hapticFeedback && Networking.LocalPlayer != null)
+            // FireGun runs on every client, so only the player holding the gun feels it
+            if(hapticFeedback && Networking.LocalPlayer != null && IsPickupOwner())
             {
                 // choose hand or expose setting instead of hardcoding
                 Networking.LocalPlayer.PlayHapticEventInHand(VRC.SDKBase.VRC_Pickup.PickupHand.Right, hapticFeedbackAmplitude, hapticFeedbackFrequency, hapticFeedbackDuration);

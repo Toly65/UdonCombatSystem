@@ -2,6 +2,53 @@
 
 All notable changes to the Udon Combat System package.
 
+## [Unreleased]
+
+## [2.5.0] - 2026-12-14
+
+### Changed
+- Editor menu items moved from **Tools > Combat System** to **Tools > UCS**: Check Setup, Create Stow HUD, Bake All Pool Icons, Bake All Stow Layout Previews, and the new Gun Animator Generator.
+- New sounds when the local player takes a bullet hit (`HealthSystem.prefab`): four CC0 clips in `Runtime/New Audio/HitsRecieved`, replacing the two `hitbod` clips.
+- New filler surface impact sounds on the Combat System Setup, G17 and M4 guns: six synthesized clips (dirt and concrete) in `Runtime/New Audio/Bullet Impacts`. They are original work and need no credit.
+- New synthesized bullet fly-by sounds in `Runtime/New Audio/Bullet Whizzes`, replacing the `bulletltor` clips.
+
+### Added
+- `UCS_ArcadeGun` is now functional: a mag-fed gun with a single-stage reload and no physical magazine.
+  - Desktop: reload key (default `Q`).
+  - VR: optional reload gesture, pointing the barrel down, up, or either (`VR Reload Gesture`, with angle and hold time). Holding the pose reloads once; move out of it to re-arm.
+  - Desktop and VR: `Auto Reload` reloads by itself when the gun runs empty.
+  - Reload sounds play on every client, and the fire-to-empty pose is cleared on every client when the reload completes.
+  - Custom inspector (`UCS_ArcadeGunEditor`).
+- Arcade example prefabs: `Prefabs/Guns/G17 Arcade setup.prefab` (one-handed) and `Prefabs/Guns/M4 Arcade setup.prefab` (two-handed), with simplified animators `Runtime/Guns/G17/G17 Arcade.controller` and `Runtime/Guns/M4/M4 Arcade.controller` (fire, fire-to-empty, chamber round).
+- `UCS_AmmoInventory` testing tools:
+  - **Unlimited Ammo** toggle. While on, every type reports plenty of ammo, nothing is consumed and returned rounds are ignored, so turning it off restores the real counts. Local to each player. Switch it with the inspector checkbox, an optional desktop hotkey (`Unlimited Ammo Toggle Key`), or the `_ToggleUnlimitedAmmo` / `_EnableUnlimitedAmmo` / `_DisableUnlimitedAmmo` events (UI Button or `SendCustomEvent`). `UCS_BeltAmmoDisplay` hides while it is on, and whenever the belt has no ammo inventory.
+  - **Prefill From Scene Mag Pools** inspector button: writes a starting count for every ammo type used by a scene `UCS_MagPool` that points at this inventory (`Prefill Mags Per Type` full mags each).
+  - `_ResetToStartingAmmo` event restores the counts the inventory started with. In play mode the inspector also has buttons for the toggle and the reset.
+- MIT `LICENSE` and `THIRD_PARTY_NOTICES.md` (credits and licenses for third-party models and audio).
+
+- `UCS_GunAnimatorGenerator` (`Tools > UCS > Gun Animator Generator`): the gun animator generator now ships in the package and no longer needs Animator As Code. It replaces the separate UCS Animator Creator Tool.
+  - Layers are named `SlideLayer`, `ChargeHandleLayer`, `ChargeHandleGrabLayer`, `FireCycleLayer` and `BulletLayer` (no `GunSlide__` prefix). Running it on a controller made by the old tool replaces the old layers and removes the empty clips the old tool left in the controller.
+  - The Animator Root and Asset Container fields are gone: everything is stored in the controller itself.
+  - Scripts can call `UCS_GunAnimatorGenerator.Generate(controller, config)` directly, with no dialogs.
+
+### Removed
+- The `Runtime/Audio` folder, which held audio with no recorded source. Everything that used it now points at `Runtime/New Audio`; if your own scenes or prefabs referenced a clip from the old folder, reassign it.
+- The unused Mixamo death animations (`Runtime/DeathAnims`), so the package no longer redistributes Mixamo files.
+
+### Fixed
+- `UCS_MagBelt`: when another player grabs the mag off your belt, the belt now spawns you a new one. Before, the belt stayed empty until you dropped and re-grabbed your gun, and that re-grab pulled the mag out of the other player's hand. The taken mag is now loaded from, and uses up, the belt owner's ammo inventory, as if the owner had grabbed it.
+- `UCS_ComplexGun`'s per-shot `Animator.Play` fallback looks up `FireCycleLayer`, but the old generator named it `GunSlide__FireCycleLayer`, so the fallback never ran. Regenerate a gun's controller with `UCS_GunAnimatorGenerator` to fix it.
+- `UCS_ComplexGun`: swapping magazines with a round chambered no longer leaves the gun unable to fire (VR, reported on 2.4.0).
+  - A live chambered round now stays chambered across a mag swap. It is left out of the ejected mag's count and added back to the new mag's count on insert.
+  - Dry-firing no longer starts the base auto-reload. The complex gun's reload never completes, so it latched `isReloading` and blocked firing even after racking the charging handle. A dry fire now just plays the empty-fire sound.
+
+- Grenades picked up from the floor no longer shake in the hand. `UCS_GrenadePickup` now makes the grenade kinematic while held, through its `VRCObjectSync`, and puts physics back on drop.
+- Magazines picked up (from the floor, a socket or the belt) no longer shake in the hand. `UCS_MagPickup` used to force them non-kinematic with gravity on while held; they now stay kinematic until dropped.
+- Firing no longer vibrates every player's controller: haptics in `FireGun` now only play for the player holding the gun (the event runs on all clients).
+- The muzzle flash restarts on every shot. `Play()` does nothing on a system that is still playing, so a flash longer than the fire interval swallowed the next shot's flash.
+- `UCS_TwoHandedManager` makes the primary and front grip colliders ignore each other. Their self-collision pushed a resting gun across a table and could jitter a held gun against its own front grip.
+- A socketed magazine no longer collides with its own gun. Its kinematic colliders sat inside the gun and shoved the gun's rigidbody, which could make a gun resting on its side creep across a table. Collisions are ignored only while the mag is socketed (`UCS_MagSocket.SetMagCollisionIgnored`).
+
 ## [2.4.0] - 2026-10-30
 
 Changes since 2.3.0. Requires Udon Stow System 1.2.x.

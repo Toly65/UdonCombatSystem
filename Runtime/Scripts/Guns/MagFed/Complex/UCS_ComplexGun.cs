@@ -58,6 +58,11 @@ public class UCS_ComplexGun : UCS_MagFedGun
         return gunPickup;
     }
 
+    public VRC_Pickup GetGunPickup()
+    {
+        return gunPickup;
+    }
+
     protected override void Start()
     {
         base.Start();
@@ -147,6 +152,13 @@ public class UCS_ComplexGun : UCS_MagFedGun
         }
 
         if (desktopReloadBlocked)
+        {
+            return;
+        }
+
+        // with an ammo inventory in use, an empty reserve has nothing to reload with
+        UCS_AmmoInventory inventory = requiredMagPool != null ? requiredMagPool.GetAmmoInventory() : null;
+        if (inventory != null && inventory.GetAmmoCount(requiredMagPool.GetResolvedAmmoInventoryTypeId()) <= 0)
         {
             return;
         }
@@ -618,14 +630,18 @@ public class UCS_ComplexGun : UCS_MagFedGun
             return;
         }
 
-        CurrentAmmo = mag.GetCurrentAmmo();
+        // A live round already in the chamber survives a mag swap (TransferAmmoToMag took it out of the count).
+        bool liveRoundChambered = bulletChambered && !bulletInChamberWasFired;
+        CurrentAmmo = mag.GetCurrentAmmo() + (liveRoundChambered ? 1 : 0);
         slideCycleNeedsChamber = CurrentAmmo > 0;
 
-        // In the complex gun, inserting a magazine should not chamber a round yet.
-        // The next rear-to-forward slide cycle is what loads the chamber.
-        bulletChambered = false;
-        bulletInChamberWasFired = false;
-        UpdateBulletVisibility(false);
+        // Otherwise inserting a magazine does not chamber a round; the next rear-to-forward slide cycle does.
+        if (!liveRoundChambered)
+        {
+            bulletChambered = false;
+            bulletInChamberWasFired = false;
+            UpdateBulletVisibility(false);
+        }
 
         // play mag-insert audio
         InsertMagazine();
@@ -676,7 +692,9 @@ public class UCS_ComplexGun : UCS_MagFedGun
         {
             Networking.SetOwner(Networking.LocalPlayer, ejectedPickupRoot.gameObject);
         }
-        mag.SetCurrentAmmo(CurrentAmmo);
+        // a live chambered round stays in the gun, so it doesn't go back into the mag
+        bool liveRoundChambered = bulletChambered && !bulletInChamberWasFired;
+        mag.SetCurrentAmmo(Mathf.Max(CurrentAmmo - (liveRoundChambered ? 1 : 0), 0));
         CurrentAmmo = 0;
         RequestSerialization();
     }
@@ -699,6 +717,12 @@ public class UCS_ComplexGun : UCS_MagFedGun
         if (slideLockedBack || slideBeingHeld)
         {
             //if the slide is locked back, or held back by the player, we don't allow firing
+            return;
+        }
+        if (!HasInfiniteAmmo() && !bulletChambered)
+        {
+            // dry fire. Don't fall into base's AutoReload: ReloadGun never completes on the complex gun, so it latches isReloading and blocks firing even after racking.
+            if (EmptyFireSound != null && barrelAudioSource != null) barrelAudioSource.PlayOneShot(EmptyFireSound);
             return;
         }
         base.TriggerPull();

@@ -130,9 +130,9 @@ public class UCS_MagSocket : UdonSharpBehaviour
                     return;
                 }
 
-                // Always spawn a full mag; the prefill-from-inventory concept has been removed.
+                // A full mag, unless the map uses an ammo inventory: then it fills from the reserve (none when it's empty).
                 VRCPlayerApi gunOwner = gun != null ? gun.GetCachedPickupOwner() : null;
-                GameObject magObject = magPool.AcquireFullMag(gunOwner);
+                GameObject magObject = magPool.GetAmmoInventory() != null ? magPool.AcquireMagWithInventory(gunOwner) : magPool.AcquireFullMag(gunOwner);
                 if (magObject != null)
                 {
                     UCS_Mag spawnedMag = magObject.GetComponent<UCS_Mag>();
@@ -147,6 +147,26 @@ public class UCS_MagSocket : UdonSharpBehaviour
         if(currentMag != null)
         {
             SetMagazineVisualObjectVisible(true);
+        }
+    }
+
+    // A socketed mag is a kinematic body with live colliders sitting inside the gun. If it can collide
+    // with the gun it shoves the gun's rigidbody around (a gun resting on its side creeps across the table).
+    // Ignored only while socketed, so a loose mag still collides with the gun normally.
+    public void SetMagCollisionIgnored(UCS_Mag mag, bool ignore)
+    {
+        if (mag == null || gun == null)
+            return;
+
+        Collider[] magColliders = mag.GetPickupRootTransform().GetComponentsInChildren<Collider>(true);
+        Collider[] gunColliders = gun.GetComponentsInChildren<Collider>(true);
+        for (int i = 0; i < magColliders.Length; i++)
+        {
+            for (int j = 0; j < gunColliders.Length; j++)
+            {
+                if (magColliders[i] != gunColliders[j])
+                    Physics.IgnoreCollision(magColliders[i], gunColliders[j], ignore);
+            }
         }
     }
 
@@ -447,6 +467,16 @@ public class UCS_MagSocket : UdonSharpBehaviour
 
         if (ejectedMag != null)
         {
+            // with an ammo inventory the leftover rounds go back to the reserve (the new mag draws on them); the
+            // dropped mag falls empty so a later pickup can't bank them twice
+            UCS_MagPool ejectedPool = ejectedMag.GetMagPool();
+            UCS_AmmoInventory inventory = ejectedPool != null ? ejectedPool.GetAmmoInventory() : null;
+            if (inventory != null)
+            {
+                int leftover = ejectedMag.GetCurrentAmmo();
+                if (leftover > 0) inventory.AddAmmo(ejectedPool.GetResolvedAmmoInventoryTypeId(), leftover);
+                ejectedMag.SetCurrentAmmo(0);
+            }
             ejectedMag.MarkDropped();
         }
 

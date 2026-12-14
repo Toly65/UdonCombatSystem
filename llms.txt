@@ -17,7 +17,7 @@ This is a VRChat Creator Companion (VCC/VPM) Unity package: `com.toly65.udon-com
 
 ## Script reference (for extending the system)
 
-- [Guns](https://github.com/Toly65/UdonCombatSystem/wiki/Script-Reference-Guns) — `UCS_BaseGun`, `UCS_MagFedGun`, `UCS_ArcadeGun` (stub, non-functional), `UCS_ComplexGun`, slide/socket/grip helpers, firing pipeline.
+- [Guns](https://github.com/Toly65/UdonCombatSystem/wiki/Script-Reference-Guns) — `UCS_BaseGun`, `UCS_MagFedGun`, `UCS_ArcadeGun` (simplified reload), `UCS_ComplexGun`, slide/socket/grip helpers, firing pipeline.
 - [Magazines](https://github.com/Toly65/UdonCombatSystem/wiki/Script-Reference-Magazines) — `UCS_Mag`, `UCS_MagPool`, `UCS_MagBelt`, `UCS_MagBeltTrigger`, `UCS_MagPickup`, `UCS_AmmoInventory`.
 - [Hitboxes and Health](https://github.com/Toly65/UdonCombatSystem/wiki/Script-Reference-Hitboxes-and-Health) — `UCS_Hitbox`, `UCS_PlayerHitbox`, `UCS_PlayerHealthObjectBase`, `UCS_HitboxUpdater`, health bar UI trackers, hitbox LOD system, teams, damage types.
 - [Effects and Projectiles](https://github.com/Toly65/UdonCombatSystem/wiki/Script-Reference-Effects-and-Projectiles) — `UCS_HitEffectsPool`, `UCS_HitEffectBase`, `UCS_ProjectileManager`.
@@ -29,12 +29,13 @@ This is a VRChat Creator Companion (VCC/VPM) Unity package: `com.toly65.udon-com
 - `Runtime/Scripts/Hitboxs/` — hitbox/health system, incl. `healthUI/` for health bar tracking.
 - `Runtime/Scripts/HitEffects/` — pooled hit effect scripts.
 - `Runtime/Scripts/DeathHandlers/` — death handler scripts.
-- `Prefabs/` — drag-in prefabs: `Combat System Setup.prefab`, `Guns/G17 setup.prefab`, `Guns/M4 setup.prefab`, `HealthSystem.prefab`, `MagBelt.prefab`, `HitSparkPoolExample.prefab`.
+- `Prefabs/` — drag-in prefabs: `Combat System Setup.prefab`, `Guns/G17 setup.prefab`, `Guns/M4 setup.prefab`, `Guns/G17 Arcade setup.prefab`, `Guns/M4 Arcade setup.prefab`, `HealthSystem.prefab`, `MagBelt.prefab`, `HitSparkPoolExample.prefab`.
 
 ## Known caveats worth checking before relying on behavior
 
 - Only the LOD 0 (Pill) hitbox tier is implemented; LOD 1 (Segmented) and LOD 2 (Articulated) have switching logic in place but no shipped hitbox content yet.
-- `UCS_ArcadeGun` is a non-functional stub with no dedicated prefab — use `UCS_ComplexGun` (G17/M4) instead.
+- `UCS_ArcadeGun` reloads in one stage (desktop key, VR point-down/up gesture, or `Auto Reload` when empty). Its animator only needs `IsFiring` (trigger) and `IsFiringLock` (bool, fire-to-empty, cleared when the reload completes); `BulletVisible` is optional. Examples: `G17 Arcade setup` and `M4 Arcade setup` with `Runtime/Guns/*/* Arcade.controller`.
+- Gun animators are built with `Editor/UCS_GunAnimatorGenerator.cs` (`Tools > UCS > Gun Animator Generator`; scripts call the static `Generate(AnimatorController, Config)`). It writes layers `SlideLayer`, optional `ChargeHandleLayer` / `ChargeHandleGrabLayer`, `FireCycleLayer` and `BulletLayer`, and params `SlideStretch` (float, physbone), `SlideLocked`, `SlideGrabbed`, `IsFiringLock`, `BulletVisible` (bools) and `IsFiring` (trigger). Regenerating replaces those layers, including `GunSlide__*` layers from the old Animator As Code tool.
 - `UCS_StationDeathHandler` is an empty, unimplemented stub — use `UCS_TeleportDeathHandler`.
 - `UCS_LegacyRagdollDeathHandler` depends on VRChat's legacy Combat API, which is unreliable in practice — not recommended for production worlds.
 - The wiki is the accurate source for current field/method names; do not assume older tutorial videos linked elsewhere reflect the current (rewritten) architecture.

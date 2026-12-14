@@ -5,27 +5,12 @@ using VRC.SDKBase;
 using VRC.Udon;
 using VRC.SDK3.Components;
 
+// Deposit zone on the belt's holster point: let go of any mag inside it and its rounds go into the belt's ammo
+// inventory (by the mag's type) and the mag returns to its pool. The trigger collider is the zone, so size it there.
 public class UCS_MagBeltTrigger : UdonSharpBehaviour
 {
-    [SerializeField] private float holsterReturnDistance = 0.05f;
     [SerializeField] private UCS_MagBelt magBelt;
-
-    private float GetScaledHolsterReturnDistance()
-    {
-        VRCPlayerApi localPlayer = Networking.LocalPlayer;
-        if (localPlayer == null)
-        {
-            return holsterReturnDistance;
-        }
-
-        float eyeHeight = localPlayer.GetAvatarEyeHeightAsMeters();
-        if (eyeHeight <= 0.01f || float.IsNaN(eyeHeight) || float.IsInfinity(eyeHeight))
-        {
-            return holsterReturnDistance;
-        }
-
-        return holsterReturnDistance * eyeHeight;
-    }
+    private UCS_Mag readyMag; // the held mag the holster is lit for
 
     public void OnTriggerEnter(Collider other)
     {
@@ -37,7 +22,8 @@ public class UCS_MagBeltTrigger : UdonSharpBehaviour
         // The collider will be a child of the mag prefab; always look in parents.
         UCS_Mag mag = other.GetComponentInParent<UCS_Mag>();
 
-        if (mag == null)
+        // the belt's own preview mag sits in the zone; it isn't a deposit
+        if (mag == null || magBelt.IsPreviewMag(mag) || mag.IsSocketed())
         {
             return;
         }
@@ -50,24 +36,22 @@ public class UCS_MagBeltTrigger : UdonSharpBehaviour
 
         if (pickup != null && pickup.IsHeld)
         {
-            float scaledHolsterReturnDistance = GetScaledHolsterReturnDistance();
-
-            if (magBelt.IsMagCloseToHolster(mag, scaledHolsterReturnDistance))
+            // Don't force a drop: mark the mag so letting go of it inside the zone deposits it.
+            VRCPlayerApi local = Networking.LocalPlayer;
+            if (pickup.currentPlayer == local)
             {
-                // Don't force a drop. Instead mark this mag so when the player drops it
-                // it will be returned to the belt. This only applies when the mag is
-                // actually close to the holster point.
-                mag.SetReturnToPool(mag.GetMagPool(), magBelt.GetMagazineHolsterPoint(), scaledHolsterReturnDistance);
+                mag.SetReturnToBelt(magBelt);
+                readyMag = mag;
+                VRC_Pickup.PickupHand hand = VRC_Pickup.PickupHand.None;
+                if (local.GetPickupInHand(VRC_Pickup.PickupHand.Right) == pickup) hand = VRC_Pickup.PickupHand.Right;
+                else if (local.GetPickupInHand(VRC_Pickup.PickupHand.Left) == pickup) hand = VRC_Pickup.PickupHand.Left;
+                magBelt.ShowDepositReady(hand);
             }
-            else
-            {
-                mag.ClearReturnToPool();
-            }
-
             return;
         }
 
-        if (magBelt.IsMagCloseToHolster(mag, GetScaledHolsterReturnDistance()))
+        // only deposit mags we own (a loose mag falling through someone else's belt isn't ours to take)
+        if (Networking.IsOwner(mag.gameObject))
         {
             magBelt.ReturnMagToBelt(mag);
         }
@@ -90,5 +74,10 @@ public class UCS_MagBeltTrigger : UdonSharpBehaviour
 
         // Clear any return-to-belt marking so the mag won't be auto-returned when dropped.
         mag.ClearReturnToPool();
+        if (mag == readyMag)
+        {
+            readyMag = null;
+            magBelt.ClearDepositReady();
+        }
     }
 }

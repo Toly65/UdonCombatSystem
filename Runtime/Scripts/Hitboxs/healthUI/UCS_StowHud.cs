@@ -13,7 +13,7 @@ using VRC.Udon;
 /// Icons come from the item's StowableManager (a BulkPreOrderPool fills them in from its Item Icon), falling back to
 /// the first letter of its name. Hidden in VR, where the stow points are physical.
 ///
-/// Needs two templates (Tools > Combat System > Create Stow HUD builds both). The column template is a vertical layout
+/// Needs two templates (Tools > UCS > Create Stow HUD builds both). The column template is a vertical layout
 /// group. The tile template's own Image is the background and it needs the children (looked up by name) "Icon" (Image),
 /// "Label" (TextMeshProUGUI), "SizeDot" and "KeyBadge" with a "Key" (TextMeshProUGUI) inside it.
 /// </summary>

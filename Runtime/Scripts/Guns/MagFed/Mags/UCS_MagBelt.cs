@@ -21,8 +21,15 @@ public class UCS_MagBelt : UdonSharpBehaviour
              "of a rifle puts them on the trigger-hand side. Both hands busy or both free keeps the last side. Flip Belt is the starting side.")]
     [SerializeField] private bool followFreeHand = true;
 
+    [Header("Deposit Feedback")]
+    [Tooltip("Swapped to Deposit Ready Material, with a buzz in that hand, while a held mag is in the deposit zone (like a stow point)")]
+    [SerializeField] private Renderer holsterRenderer;
+    [SerializeField] private Material depositReadyMaterial;
+    private Material holsterDefaultMaterial;
+
     [SerializeField] private bool UseFullHipRotation = false; //if true, the belt will match the full rotation of the hips, which can be useful for certain avatar types, but can cause jitter on others. If false, the belt will only match the yaw rotation of the hips, which is more stable for most avatars.
     private VRCPlayerApi localPlayer;
+    private UCS_BeltAmmoDisplay ammoDisplay; // driven from this PostLateUpdate so there is a single per-frame update
 
     private bool beltFlipped = false;
     private GameObject currentPreviewMag;
@@ -78,6 +85,25 @@ public class UCS_MagBelt : UdonSharpBehaviour
         return MagazineHolsterPoint;
     }
 
+    // Read-only state for the belt ammo display.
+    public UCS_AmmoInventory GetAmmoInventory() { return ammoInventory; }
+    public string GetRequestedMagTypeId() { return activeMagPool != null ? activeMagPool.GetResolvedAmmoInventoryTypeId() : requestedMagTypeId; }
+    public int GetRequestedMagCapacity() { return activeMagPool != null ? activeMagPool.GetMaxAmmo() : 0; }
+    public Transform GetHipPoint() { return BeltHipBone != null ? BeltHipBone : transform; }
+    public bool IsPreviewMag(UCS_Mag mag) { return mag != null && mag == currentPreviewMagData; }
+
+    // Called by UCS_MagBeltTrigger: same feedback as a stow point becoming receptive.
+    public void ShowDepositReady(VRC_Pickup.PickupHand hand)
+    {
+        if (holsterRenderer != null && depositReadyMaterial != null) holsterRenderer.sharedMaterial = depositReadyMaterial;
+        if (Utilities.IsValid(localPlayer) && hand != VRC_Pickup.PickupHand.None) localPlayer.PlayHapticEventInHand(hand, 0.1f, 1f, 1f);
+    }
+
+    public void ClearDepositReady()
+    {
+        if (holsterRenderer != null && holsterDefaultMaterial != null) holsterRenderer.sharedMaterial = holsterDefaultMaterial;
+    }
+
     private void AlignPreviewMagToHolster()
     {
         if (currentPreviewMagData == null || MagazineHolsterPoint == null)
@@ -116,10 +142,12 @@ public class UCS_MagBelt : UdonSharpBehaviour
     void Start()
     {
         localPlayer = Networking.LocalPlayer;
+        if (holsterRenderer != null) holsterDefaultMaterial = holsterRenderer.sharedMaterial;
         baseLocalScale = transform.localScale;
         avatarScaleMultiplier = 1f;
         beltColliders = GetComponentsInChildren<Collider>(true);
         beltRigidbodies = GetComponentsInChildren<Rigidbody>(true);
+        ammoDisplay = GetComponentInChildren<UCS_BeltAmmoDisplay>(true);
         DisableBeltPhysics();
         FlipBelt(flipBelt);
         UpdateAvatarScale(localPlayer);
@@ -193,7 +221,8 @@ public class UCS_MagBelt : UdonSharpBehaviour
         {
             for (int i = 0; i < beltColliders.Length; i++)
             {
-                if (beltColliders[i] != null)
+                // triggers stay on: the holster's deposit zone (UCS_MagBeltTrigger) is one
+                if (beltColliders[i] != null && !beltColliders[i].isTrigger)
                 {
                     beltColliders[i].enabled = false;
                 }
@@ -248,6 +277,9 @@ public class UCS_MagBelt : UdonSharpBehaviour
         }
 
         AlignPreviewMagToHolster();
+
+        // after the holster has moved, so the readout doesn't lag a frame
+        if (ammoDisplay != null) ammoDisplay.Tick();
     }
 
     // Called by guns when one of their grips is grabbed or released. Deferred a frame because the
@@ -347,18 +379,7 @@ public class UCS_MagBelt : UdonSharpBehaviour
             return;
         }
 
-        if (ammoInventory != null)
-        {
-            string magTypeId = mag.GetMagTypeId();
-            int availableAmmo = ammoInventory.GetAmmoCount(magTypeId);
-            int fillAmount = Mathf.Min(mag.GetMaxAmmo(), Mathf.Max(0, availableAmmo));
-            mag.SetCurrentAmmo(fillAmount);
-
-            if (fillAmount > 0)
-            {
-                ammoInventory.ConsumeAmmo(magTypeId, fillAmount);
-            }
-        }
+        FillFromInventory(mag);
 
         if (currentPreviewMag == mag.gameObject)
         {
@@ -366,12 +387,44 @@ public class UCS_MagBelt : UdonSharpBehaviour
             currentPreviewMagData = null;
             SendCustomEventDelayedFrames(nameof(RespawnRequestedPreview), 1);
         }
-        // when a mag is picked up by the player from the belt, restore physics on the pickup rigidbody
-        if (mag != null)
+        // physics stays off while the mag is held; UCS_MagPickup.OnDrop restores it
+    }
+
+    // Loads the mag from this belt's ammo inventory, same as the owner grabbing it. Only the pickup child changes
+    // owner on a grab, so we still own the mag root and its synced ammo count.
+    private void FillFromInventory(UCS_Mag mag)
+    {
+        if (ammoInventory == null)
         {
-            mag.SetPickupUseGravity(true);
-            mag.SetPickupKinematic(false);
+            return;
         }
+
+        UCS_MagPool pool = mag.GetMagPool();
+        string inventoryTypeId = pool != null ? pool.GetResolvedAmmoInventoryTypeId() : mag.GetMagTypeId();
+        int availableAmmo = ammoInventory.GetAmmoCount(inventoryTypeId);
+        int fillAmount = Mathf.Min(mag.GetMaxAmmo(), Mathf.Max(0, availableAmmo));
+        mag.SetCurrentAmmo(fillAmount);
+
+        if (fillAmount > 0)
+        {
+            ammoInventory.ConsumeAmmo(inventoryTypeId, fillAmount);
+        }
+    }
+
+    // Another player took our preview mag (its pickup changed owner). Let it go without pooling it
+    // (it's in their hand now), charge it to our inventory, and put a fresh one on the belt.
+    public void OnPreviewMagTaken(UCS_Mag mag)
+    {
+        if (mag == null || mag != currentPreviewMagData)
+        {
+            return;
+        }
+
+        FillFromInventory(mag);
+        mag.SetSourceBelt(null);
+        currentPreviewMag = null;
+        currentPreviewMagData = null;
+        RespawnRequestedPreview();
     }
 
     public bool ReturnMagToBelt(UCS_Mag mag)
@@ -397,7 +450,17 @@ public class UCS_MagBelt : UdonSharpBehaviour
             return false;
         }
 
+        // the belt's inventory is the one its mags fill from, so deposits land there even if the pool has none (or another)
+        if (ammoInventory != null)
+        {
+            int rounds = mag.GetCurrentAmmo();
+            if (rounds > 0) ammoInventory.AddAmmo(magPool.GetResolvedAmmoInventoryTypeId(), rounds);
+            mag.SetCurrentAmmo(0);
+        }
+
         magPool.ReturnMagToPool(mag);
+        // the mag deactivates inside the zone, so the trigger never sees it leave
+        ClearDepositReady();
 
         RespawnRequestedPreview();
         return true;
@@ -457,11 +520,13 @@ public class UCS_MagBelt : UdonSharpBehaviour
         {
             beltFlipped = true;
             ApplyBeltScale();
+            if (ammoDisplay != null) ammoDisplay.SetFlipped(true);
         }
         else if (!flip && beltFlipped)
         {
             beltFlipped = false;
             ApplyBeltScale();
+            if (ammoDisplay != null) ammoDisplay.SetFlipped(false);
         }
     }
 

@@ -225,6 +225,7 @@ public class UCS_PlayerHealthObjectBase : UdonSharpBehaviour
         }
 
         deathHandled = true;
+        _deathHandler.lastKillerPlayerId = lastBlamedPlayerID;
         _deathHandler.HandlePlayerDeath(targetPlayer);
 
         // Schedule health restoration to match the legacy combat system's respawn delay.

@@ -15,7 +15,7 @@ public static class UCS_StowHudBuilder
     private static readonly Color PanelColor = new Color(0.14f, 0.14f, 0.16f, 0.85f);
     private static readonly Color GreyText = new Color(0.78f, 0.78f, 0.8f, 1f);
 
-    [MenuItem("Tools/Combat System/Create Stow HUD")]
+    [MenuItem("Tools/UCS/Create Stow HUD")]
     private static void Create()
     {
         var health = Object.FindObjectOfType<UCS_HealthBarsManager>();

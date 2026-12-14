@@ -555,8 +555,10 @@ MonoBehaviour:
   _deathHandler: {fileID: 6424478718670084636}
   localHitAudioSource: {fileID: 931056965621113119}
   localBulletHitSounds:
-  - {fileID: 8300000, guid: 1f3f2b53059880444978eb5b4e7439fd, type: 3}
-  - {fileID: 8300000, guid: 32c2d8dcec16ec646b1a95c56ac20dc8, type: 3}
+  - {fileID: 8300000, guid: 0609d84a334d99e459205fe027f4ac86, type: 3}
+  - {fileID: 8300000, guid: 5e3a386742d8d2443b0888fee4e90a02, type: 3}
+  - {fileID: 8300000, guid: ae5277620b0e1f5448f819874c6f2585, type: 3}
+  - {fileID: 8300000, guid: 5f34416a98ea5394eb34cf7d0c74ad7c, type: 3}
   damageVignette: {fileID: 8193238006095349482}
   vignetteHoldSeconds: 0.4
   vignetteFadeSeconds: 2

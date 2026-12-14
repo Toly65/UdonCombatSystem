@@ -24,6 +24,7 @@ public class UCS_Mag : UdonSharpBehaviour
     private bool isInUse;
     private UCS_MagBelt sourceBelt;
     private UCS_MagPool returnToPoolOnDrop;
+    private UCS_MagBelt returnBelt;
     private Transform returnHolsterPoint;
     private float returnHolsterDistance;
     private UCS_MagSocket currentSocket;
@@ -294,12 +295,18 @@ public class UCS_Mag : UdonSharpBehaviour
 
     public void SetSocket(UCS_MagSocket socket)
     {
+        if (currentSocket != null && currentSocket != socket)
+            currentSocket.SetMagCollisionIgnored(this, false);
         currentSocket = socket;
+        if (socket != null)
+            socket.SetMagCollisionIgnored(this, true);
         SetSocketed(socket != null);
     }
 
     public void ClearSocket()
     {
+        if (currentSocket != null)
+            currentSocket.SetMagCollisionIgnored(this, false);
         currentSocket = null;
         SetSocketed(false);
     }
@@ -571,6 +578,7 @@ public class UCS_Mag : UdonSharpBehaviour
         sourceBelt = null;
         dropTime = 0f;
         returnToPoolOnDrop = null;
+        returnBelt = null;
         returnHolsterPoint = null;
         returnHolsterDistance = 0f;
         // Reset visuals: disable pickup root and visual by default so pooled mags aren't interactable/visible until spawned.
@@ -651,11 +659,17 @@ public class UCS_Mag : UdonSharpBehaviour
             }
 
             UCS_MagPool pool = returnToPoolOnDrop;
+            UCS_MagBelt belt = returnBelt;
             returnToPoolOnDrop = null;
+            returnBelt = null;
             returnHolsterPoint = null;
             returnHolsterDistance = 0f;
 
-            if (isStillNearHolster && pool != null)
+            if (isStillNearHolster && belt != null)
+            {
+                belt.ReturnMagToBelt(this);
+            }
+            else if (isStillNearHolster && pool != null)
             {
                 pool.ReturnMagToPool(this);
             }
@@ -669,8 +683,18 @@ public class UCS_Mag : UdonSharpBehaviour
         returnHolsterDistance = maxDistance;
     }
 
+    // Dropped while still in the belt's deposit zone, the mag's rounds go into the belt's ammo inventory.
+    public void SetReturnToBelt(UCS_MagBelt belt)
+    {
+        returnBelt = belt;
+        returnToPoolOnDrop = GetMagPool();
+        returnHolsterPoint = null; // the belt trigger's exit clears this, so no distance check on drop
+        returnHolsterDistance = 0f;
+    }
+
     public void ClearReturnToPool()
     {
+        returnBelt = null;
         returnToPoolOnDrop = null;
         returnHolsterPoint = null;
         returnHolsterDistance = 0f;

@@ -5,7 +5,7 @@ using UnityEditor;
 using UnityEngine;
 using VRC.SDKBase;
 
-// Tools > Combat System > Check Setup: lists what is missing or miswired in the open scene for the stow system, the stow
+// Tools > UCS > Check Setup: lists what is missing or miswired in the open scene for the stow system, the stow
 // HUD, pools and stowable items, with a Select button on each and a one-click fix where there is one.
 public partial class UCS_SetupValidator : EditorWindow
 {
@@ -24,7 +24,7 @@ public partial class UCS_SetupValidator : EditorWindow
     private readonly List<Issue> issues = new List<Issue>();
     private Vector2 scroll;
 
-    [MenuItem("Tools/Combat System/Check Setup")]
+    [MenuItem("Tools/UCS/Check Setup")]
     private static void Open()
     {
         var window = GetWindow<UCS_SetupValidator>("Check Setup");
@@ -96,6 +96,7 @@ public partial class UCS_SetupValidator : EditorWindow
         CheckStow();
         CheckHud();
         CheckPools();
+        CheckAmmoInventory();
         CheckStowables();
         CheckPrograms();
         Repaint();
@@ -139,7 +140,7 @@ public partial class UCS_SetupValidator : EditorWindow
         if (health != null && manager != null && huds.Length == 0)
         {
             Add(Level.Warning, "There is a stow system but no stow HUD hotbar.", health, "Create HUD", () =>
-                EditorApplication.ExecuteMenuItem("Tools/Combat System/Create Stow HUD"));
+                EditorApplication.ExecuteMenuItem("Tools/UCS/Create Stow HUD"));
         }
         else if (huds.Length > 1)
         {
@@ -177,6 +178,34 @@ public partial class UCS_SetupValidator : EditorWindow
             {
                 Add(Level.Warning, "Pool '" + pool.name + "' has an icon but no Item Name.", pool);
             }
+        }
+    }
+
+    // An ammo inventory is opt-in per map: once there is one, every mag pool and belt should point at it, or that mag
+    // type stays infinite (belt mags fill from nothing, desktop pickups aren't banked).
+    private void CheckAmmoInventory()
+    {
+        UCS_AmmoInventory[] inventories = FindObjectsOfType<UCS_AmmoInventory>(true);
+        if (inventories.Length == 0) return;
+        UCS_AmmoInventory inventory = inventories[0];
+        if (inventories.Length > 1) Add(Level.Warning, inventories.Length + " ammo inventories in the scene; pools and belts should all share one.", inventories[1]);
+
+        CheckInventoryRef(FindObjectsOfType<UCS_MagPool>(true), "ammoInventory", inventory, "Mag pool", "its mags hand out and bank rounds without it");
+        CheckInventoryRef(FindObjectsOfType<UCS_MagBelt>(true), "ammoInventory", inventory, "Mag belt", "belt mags come out full no matter the reserve");
+    }
+
+    private void CheckInventoryRef(Component[] components, string field, UCS_AmmoInventory inventory, string what, string effect)
+    {
+        foreach (Component c in components)
+        {
+            if (new SerializedObject(c).FindProperty(field).objectReferenceValue != null) continue;
+            Component captured = c;
+            Add(Level.Warning, what + " '" + c.name + "' has no Ammo Inventory, so " + effect + ".", c, "Assign", () =>
+            {
+                var so = new SerializedObject(captured);
+                so.FindProperty(field).objectReferenceValue = inventory;
+                so.ApplyModifiedProperties();
+            });
         }
     }
 

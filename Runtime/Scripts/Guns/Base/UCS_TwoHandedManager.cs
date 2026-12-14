@@ -113,6 +113,8 @@ public class UCS_TwoHandedManager : UdonSharpBehaviour
             gunVisualRestLocalRotation = gunVisual.localRotation;
         }
 
+        IgnoreGripSelfCollision();
+
         // Disable secondary until primary is held locally.
         if (secondaryGripPickup != null)
             secondaryGripPickup.pickupable = false;
@@ -124,6 +126,26 @@ public class UCS_TwoHandedManager : UdonSharpBehaviour
         // Sync the initial (empty) grip state so remote clients start consistent.
         if (Networking.IsOwner(gameObject))
             RequestSerialization();
+    }
+
+    // The two grips are separate rigidbodies whose colliders overlap the gun (and each other).
+    // Left alone they push each other apart: a gun resting on its side creeps across the table,
+    // and a held gun jitters against its own front grip. Nothing here needs them to collide.
+    private void IgnoreGripSelfCollision()
+    {
+        if (primaryGripPickup == null || secondaryGripPickup == null)
+            return;
+
+        Collider[] primaryColliders = primaryGripPickup.GetComponentsInChildren<Collider>(true);
+        Collider[] secondaryColliders = secondaryGripPickup.GetComponentsInChildren<Collider>(true);
+        for (int i = 0; i < primaryColliders.Length; i++)
+        {
+            for (int j = 0; j < secondaryColliders.Length; j++)
+            {
+                if (primaryColliders[i] != secondaryColliders[j])
+                    Physics.IgnoreCollision(primaryColliders[i], secondaryColliders[j]);
+            }
+        }
     }
 
     void Update()

@@ -168,8 +168,8 @@ MonoBehaviour:
   PlayerLaunchSpeed: 6
   Audio: {fileID: 1750938288111836833}
   CloseClip: {fileID: 8300000, guid: 86554e78e42cf9b4da32e213a9dacd51, type: 3}
-  MidClip: {fileID: 8300000, guid: f8f53fc50b706ac44b53e6c70641f651, type: 3}
-  FarClip: {fileID: 8300000, guid: be1ab3b4584e42346b086d2465106503, type: 3}
+  MidClip: {fileID: 8300000, guid: 9062cb4f39cabea45b7fc749d0deb4a8, type: 3}
+  FarClip: {fileID: 8300000, guid: dd83e04ae437b3f42b21da11d9df1c1a, type: 3}
   MidDistance: 50
   FarDistance: 250
 --- !u!114 &3869114497739913059
@@ -199,8 +199,8 @@ MonoBehaviour:
   publicVariablesUnityEngineObjects:
   - {fileID: 1750938288111836833}
   - {fileID: 8300000, guid: 86554e78e42cf9b4da32e213a9dacd51, type: 3}
-  - {fileID: 8300000, guid: f8f53fc50b706ac44b53e6c70641f651, type: 3}
-  - {fileID: 8300000, guid: be1ab3b4584e42346b086d2465106503, type: 3}
+  - {fileID: 8300000, guid: 9062cb4f39cabea45b7fc749d0deb4a8, type: 3}
+  - {fileID: 8300000, guid: dd83e04ae437b3f42b21da11d9df1c1a, type: 3}
   publicVariablesSerializationDataFormat: 0
 --- !u!1 &5575288609813188192
 GameObject:

@@ -5,7 +5,7 @@ using UnityEngine;
 
 // Renders an object to a sprite for the spawn menu's item tiles. Ported from the VRCRP ItemClass "Bake Preview":
 // same camera angle (25 degrees down, 45 degrees round), PNG into Assets/ItemPreviews.
-// On a BulkPreOrderPool: the Bake Icon button under Item Icon, or Tools/Combat System/Bake All Pool Icons
+// On a BulkPreOrderPool: the Bake Icon button under Item Icon, or Tools/UCS/Bake All Pool Icons
 // for every pool in the open scene. VRCRP's ItemClass inspector calls BakeObject too (by reflection, since it
 // lives in the default assembly and can't reference this editor-only one).
 public static class UCS_PoolIconBaker
@@ -13,7 +13,7 @@ public static class UCS_PoolIconBaker
     private const string OutFolder = "Assets/ItemPreviews";
     private const int PreviewLayer = 31; // temporarily used so the camera sees only the preview copy
 
-    [MenuItem("Tools/Combat System/Bake All Pool Icons")]
+    [MenuItem("Tools/UCS/Bake All Pool Icons")]
     private static void BakeAll()
     {
         int baked = 0;

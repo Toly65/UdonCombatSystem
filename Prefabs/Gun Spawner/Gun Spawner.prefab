@@ -9440,13 +9440,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 5401292654021058814}
   magazineAudioSource: {fileID: 756974414174191560}
   firemechanicsAudioSource: {fileID: 756974414174191560}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -9504,12 +9504,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 5401292654021058814}
   - {fileID: 756974414174191560}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 2150413012732456028}
   - {fileID: 8302634536777608289}
   - {fileID: 524815127368012861}
@@ -9770,13 +9770,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 1816730054650126196}
   magazineAudioSource: {fileID: 2398995336318919910}
   firemechanicsAudioSource: {fileID: 2398995336318919910}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -9834,12 +9834,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 1816730054650126196}
   - {fileID: 2398995336318919910}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 1801695227546389375}
   - {fileID: 7097866115587296643}
   - {fileID: 2009059572123526343}
@@ -10402,13 +10402,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 6257844623463688684}
   magazineAudioSource: {fileID: 8462447582421700866}
   firemechanicsAudioSource: {fileID: 8462447582421700866}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -10466,12 +10466,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 6257844623463688684}
   - {fileID: 8462447582421700866}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 4012789572149182151}
   - {fileID: 7041706331614929722}
   - {fileID: 4427560365943580930}
@@ -11691,13 +11691,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 4390954619114825921}
   magazineAudioSource: {fileID: 3370356988138599944}
   firemechanicsAudioSource: {fileID: 3370356988138599944}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -11755,12 +11755,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 4390954619114825921}
   - {fileID: 3370356988138599944}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 3986533319342474509}
   - {fileID: 8113256833109692756}
   - {fileID: 91090136014200597}
@@ -19820,13 +19820,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 8382827041311104815}
   magazineAudioSource: {fileID: 7733197358795386682}
   firemechanicsAudioSource: {fileID: 7733197358795386682}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -19884,12 +19884,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 8382827041311104815}
   - {fileID: 7733197358795386682}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 1652122745648396752}
   - {fileID: 117500838584272963}
   - {fileID: 3255423792585245128}
@@ -21477,13 +21477,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 182236438877268890}
   magazineAudioSource: {fileID: 6583754002752240816}
   firemechanicsAudioSource: {fileID: 6583754002752240816}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -21541,12 +21541,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 182236438877268890}
   - {fileID: 6583754002752240816}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7960614859754207592}
   - {fileID: 2560900781498189918}
   - {fileID: 159138119823426593}
@@ -29453,13 +29453,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 1067879401815915774}
   magazineAudioSource: {fileID: 5549789005932602307}
   firemechanicsAudioSource: {fileID: 5549789005932602307}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -29517,12 +29517,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 1067879401815915774}
   - {fileID: 5549789005932602307}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7268704983087847633}
   - {fileID: 4829806909798219224}
   - {fileID: 8711050691465485970}
@@ -39171,13 +39171,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2999701950604141736}
   magazineAudioSource: {fileID: 6268534862622035827}
   firemechanicsAudioSource: {fileID: 6268534862622035827}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -39235,12 +39235,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2999701950604141736}
   - {fileID: 6268534862622035827}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 6222113850771188205}
   - {fileID: 3717518905792565841}
   - {fileID: 3274091113046792770}
@@ -41611,13 +41611,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 4971473362075662486}
   magazineAudioSource: {fileID: 7346760914661808337}
   firemechanicsAudioSource: {fileID: 7346760914661808337}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -41675,12 +41675,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 4971473362075662486}
   - {fileID: 7346760914661808337}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 5905466260592950354}
   - {fileID: 8481118859464724461}
   - {fileID: 8338074993273305682}
@@ -43050,13 +43050,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 8744849914149680968}
   magazineAudioSource: {fileID: 2002760075402788727}
   firemechanicsAudioSource: {fileID: 2002760075402788727}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -43114,12 +43114,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 8744849914149680968}
   - {fileID: 2002760075402788727}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 5562156424473341239}
   - {fileID: 7591858636154807360}
   - {fileID: 2547252708583894051}
@@ -44566,13 +44566,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2631792213529686843}
   magazineAudioSource: {fileID: 8330296780947121162}
   firemechanicsAudioSource: {fileID: 8330296780947121162}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -44630,12 +44630,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2631792213529686843}
   - {fileID: 8330296780947121162}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 5544955180571107334}
   - {fileID: 2354666471130194149}
   - {fileID: 3502308506603347206}
@@ -44811,13 +44811,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2920225566317616512}
   magazineAudioSource: {fileID: 368048114852870175}
   firemechanicsAudioSource: {fileID: 368048114852870175}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -44875,12 +44875,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2920225566317616512}
   - {fileID: 368048114852870175}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 3219758066646001780}
   - {fileID: 6288764009951805493}
   - {fileID: 2672979471658318310}
@@ -67488,13 +67488,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2035014063329416879}
   magazineAudioSource: {fileID: 7869838378656486833}
   firemechanicsAudioSource: {fileID: 7869838378656486833}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -67552,12 +67552,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2035014063329416879}
   - {fileID: 7869838378656486833}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7191349071768282178}
   - {fileID: 2929827855781305496}
   - {fileID: 2793907876302063600}
@@ -73575,13 +73575,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 5864224554748523623}
   magazineAudioSource: {fileID: 7124891560377890705}
   firemechanicsAudioSource: {fileID: 7124891560377890705}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -73639,12 +73639,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 5864224554748523623}
   - {fileID: 7124891560377890705}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 115233246086044322}
   - {fileID: 5946978335826588706}
   - {fileID: 1017156243241889198}
@@ -77537,13 +77537,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 6349407656288995550}
   magazineAudioSource: {fileID: 6835263333620715937}
   firemechanicsAudioSource: {fileID: 6835263333620715937}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -77601,12 +77601,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 6349407656288995550}
   - {fileID: 6835263333620715937}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 3194480502446237473}
   - {fileID: 986494998709101767}
   - {fileID: 6308208505932023743}
@@ -84195,13 +84195,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 4832184470045712540}
   magazineAudioSource: {fileID: 2710068676503607834}
   firemechanicsAudioSource: {fileID: 2710068676503607834}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -84259,12 +84259,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 4832184470045712540}
   - {fileID: 2710068676503607834}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7837576615046397141}
   - {fileID: 1635625962455475474}
   - {fileID: 6267868327805151732}
@@ -85794,13 +85794,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 7391633878235140421}
   magazineAudioSource: {fileID: 8140144336406903737}
   firemechanicsAudioSource: {fileID: 8140144336406903737}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -85858,12 +85858,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 7391633878235140421}
   - {fileID: 8140144336406903737}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7469977552120640910}
   - {fileID: 8328255227683564792}
   - {fileID: 368720326604419205}
@@ -95561,13 +95561,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 6948684005583692517}
   magazineAudioSource: {fileID: 960421754234012805}
   firemechanicsAudioSource: {fileID: 960421754234012805}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -95625,12 +95625,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 6948684005583692517}
   - {fileID: 960421754234012805}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 2760860036042507389}
   - {fileID: 2132581139261889112}
   - {fileID: 9099678162049490857}
@@ -96311,13 +96311,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 4668120731929887635}
   magazineAudioSource: {fileID: 2975206439819196871}
   firemechanicsAudioSource: {fileID: 2975206439819196871}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -96375,12 +96375,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 4668120731929887635}
   - {fileID: 2975206439819196871}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 4185142241952144283}
   - {fileID: 1021770329945776600}
   - {fileID: 4656676980192042949}
@@ -106702,13 +106702,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 7586360370175169254}
   magazineAudioSource: {fileID: 8620066832764899454}
   firemechanicsAudioSource: {fileID: 8620066832764899454}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -106766,12 +106766,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 7586360370175169254}
   - {fileID: 8620066832764899454}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 3094792939978917916}
   - {fileID: 410783642993583096}
   - {fileID: 5343621707311808508}
@@ -116244,13 +116244,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 5033460939425181919}
   magazineAudioSource: {fileID: 1184562936215380845}
   firemechanicsAudioSource: {fileID: 1184562936215380845}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -116308,12 +116308,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 5033460939425181919}
   - {fileID: 1184562936215380845}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 3659909662389229115}
   - {fileID: 259271800306339574}
   - {fileID: 2888231855694796617}
@@ -121738,8 +121738,8 @@ MonoBehaviour:
   PlayerLaunchSpeed: 6
   Audio: {fileID: 4708576665836010623}
   CloseClip: {fileID: 8300000, guid: 86554e78e42cf9b4da32e213a9dacd51, type: 3}
-  MidClip: {fileID: 8300000, guid: f8f53fc50b706ac44b53e6c70641f651, type: 3}
-  FarClip: {fileID: 8300000, guid: be1ab3b4584e42346b086d2465106503, type: 3}
+  MidClip: {fileID: 8300000, guid: 9062cb4f39cabea45b7fc749d0deb4a8, type: 3}
+  FarClip: {fileID: 8300000, guid: dd83e04ae437b3f42b21da11d9df1c1a, type: 3}
   MidDistance: 50
   FarDistance: 250
 --- !u!114 &3800568238383934593
@@ -121769,8 +121769,8 @@ MonoBehaviour:
   publicVariablesUnityEngineObjects:
   - {fileID: 4708576665836010623}
   - {fileID: 8300000, guid: 86554e78e42cf9b4da32e213a9dacd51, type: 3}
-  - {fileID: 8300000, guid: f8f53fc50b706ac44b53e6c70641f651, type: 3}
-  - {fileID: 8300000, guid: be1ab3b4584e42346b086d2465106503, type: 3}
+  - {fileID: 8300000, guid: 9062cb4f39cabea45b7fc749d0deb4a8, type: 3}
+  - {fileID: 8300000, guid: dd83e04ae437b3f42b21da11d9df1c1a, type: 3}
   publicVariablesSerializationDataFormat: 0
 --- !u!1 &4055563768572824079
 GameObject:
@@ -155944,8 +155944,8 @@ MonoBehaviour:
   PlayerLaunchSpeed: 6
   Audio: {fileID: 8026030094672774589}
   CloseClip: {fileID: 8300000, guid: 86554e78e42cf9b4da32e213a9dacd51, type: 3}
-  MidClip: {fileID: 8300000, guid: f8f53fc50b706ac44b53e6c70641f651, type: 3}
-  FarClip: {fileID: 8300000, guid: be1ab3b4584e42346b086d2465106503, type: 3}
+  MidClip: {fileID: 8300000, guid: 9062cb4f39cabea45b7fc749d0deb4a8, type: 3}
+  FarClip: {fileID: 8300000, guid: dd83e04ae437b3f42b21da11d9df1c1a, type: 3}
   MidDistance: 50
   FarDistance: 250
 --- !u!114 &6786947765603049054
@@ -155975,8 +155975,8 @@ MonoBehaviour:
   publicVariablesUnityEngineObjects:
   - {fileID: 8026030094672774589}
   - {fileID: 8300000, guid: 86554e78e42cf9b4da32e213a9dacd51, type: 3}
-  - {fileID: 8300000, guid: f8f53fc50b706ac44b53e6c70641f651, type: 3}
-  - {fileID: 8300000, guid: be1ab3b4584e42346b086d2465106503, type: 3}
+  - {fileID: 8300000, guid: 9062cb4f39cabea45b7fc749d0deb4a8, type: 3}
+  - {fileID: 8300000, guid: dd83e04ae437b3f42b21da11d9df1c1a, type: 3}
   publicVariablesSerializationDataFormat: 0
 --- !u!1 &4912893759857379492
 GameObject:
@@ -157099,13 +157099,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2015424364220405103}
   magazineAudioSource: {fileID: 5941722922362669382}
   firemechanicsAudioSource: {fileID: 5941722922362669382}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -157163,12 +157163,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2015424364220405103}
   - {fileID: 5941722922362669382}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 8138951330914379509}
   - {fileID: 6203709565455446860}
   - {fileID: 5435513308085030546}
@@ -169083,13 +169083,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 5878051752890235251}
   magazineAudioSource: {fileID: 1147920961129606510}
   firemechanicsAudioSource: {fileID: 1147920961129606510}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -169147,12 +169147,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 5878051752890235251}
   - {fileID: 1147920961129606510}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 5727887771537847575}
   - {fileID: 321964145874235290}
   - {fileID: 2674224757903351391}
@@ -171730,13 +171730,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 9095981530103723522}
   magazineAudioSource: {fileID: 573773364262983483}
   firemechanicsAudioSource: {fileID: 573773364262983483}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -171794,12 +171794,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 9095981530103723522}
   - {fileID: 573773364262983483}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 6861655104103877335}
   - {fileID: 5710601374526992431}
   - {fileID: 469628236501163965}
@@ -175812,13 +175812,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 5752101173203984298}
   magazineAudioSource: {fileID: 8810873288994128961}
   firemechanicsAudioSource: {fileID: 8810873288994128961}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -175876,12 +175876,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 5752101173203984298}
   - {fileID: 8810873288994128961}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7549563391852080785}
   - {fileID: 6689090356874969816}
   - {fileID: 4863797933082294077}
@@ -176514,13 +176514,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 427706365264903792}
   magazineAudioSource: {fileID: 7255444925907818308}
   firemechanicsAudioSource: {fileID: 7255444925907818308}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -176578,12 +176578,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 427706365264903792}
   - {fileID: 7255444925907818308}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 4653677670586505918}
   - {fileID: 1486848160699715132}
   - {fileID: 1551031464215620822}
@@ -177028,13 +177028,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 1003129342307941171}
   magazineAudioSource: {fileID: 1863356654315064380}
   firemechanicsAudioSource: {fileID: 1863356654315064380}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -177092,12 +177092,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 1003129342307941171}
   - {fileID: 1863356654315064380}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7268848450725763645}
   - {fileID: 8071144597311155824}
   - {fileID: 6926650047809481551}
@@ -178330,13 +178330,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 3299576217545295767}
   magazineAudioSource: {fileID: 7248776963659247069}
   firemechanicsAudioSource: {fileID: 7248776963659247069}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -178394,12 +178394,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 3299576217545295767}
   - {fileID: 7248776963659247069}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 510620386847168666}
   - {fileID: 6185641110939627675}
   - {fileID: 5422682955595563822}
@@ -201699,13 +201699,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2564074065104213778}
   magazineAudioSource: {fileID: 3401559070681056010}
   firemechanicsAudioSource: {fileID: 3401559070681056010}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -201763,12 +201763,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2564074065104213778}
   - {fileID: 3401559070681056010}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 5283763482214707385}
   - {fileID: 7526095105588780092}
   - {fileID: 308306409847021603}
@@ -213551,13 +213551,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 1537574395673010070}
   magazineAudioSource: {fileID: 7869598687068253518}
   firemechanicsAudioSource: {fileID: 7869598687068253518}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -213615,12 +213615,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 1537574395673010070}
   - {fileID: 7869598687068253518}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7244711616532902033}
   - {fileID: 5488552060896849889}
   - {fileID: 8576198497483377270}
@@ -221952,13 +221952,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 990486213070705061}
   magazineAudioSource: {fileID: 5769369561012908047}
   firemechanicsAudioSource: {fileID: 5769369561012908047}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -222016,12 +222016,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 990486213070705061}
   - {fileID: 5769369561012908047}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 796047250361653858}
   - {fileID: 9112405194959861456}
   - {fileID: 4255134036602115754}
@@ -223418,13 +223418,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2427250270643538853}
   magazineAudioSource: {fileID: 524855798343315266}
   firemechanicsAudioSource: {fileID: 524855798343315266}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -223482,12 +223482,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2427250270643538853}
   - {fileID: 524855798343315266}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 791931454393669591}
   - {fileID: 3230559146739836285}
   - {fileID: 1225387065485853009}
@@ -234652,13 +234652,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 3906725074331382428}
   magazineAudioSource: {fileID: 5936206905904742925}
   firemechanicsAudioSource: {fileID: 5936206905904742925}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -234716,12 +234716,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 3906725074331382428}
   - {fileID: 5936206905904742925}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7522311493476010715}
   - {fileID: 3247496233670761796}
   - {fileID: 6476979099827161822}
@@ -237937,13 +237937,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 1683839914816600171}
   magazineAudioSource: {fileID: 2729084958864531500}
   firemechanicsAudioSource: {fileID: 2729084958864531500}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -238001,12 +238001,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 1683839914816600171}
   - {fileID: 2729084958864531500}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 5510476569427967283}
   - {fileID: 6291303847995904308}
   - {fileID: 3732092546078902875}
@@ -250476,13 +250476,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 3110288099401799746}
   magazineAudioSource: {fileID: 836809526340361171}
   firemechanicsAudioSource: {fileID: 836809526340361171}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -250540,12 +250540,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 3110288099401799746}
   - {fileID: 836809526340361171}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 6745564176150390564}
   - {fileID: 7241538471857172598}
   - {fileID: 5719922213458368098}
@@ -263236,13 +263236,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2184157345236526018}
   magazineAudioSource: {fileID: 8382327728974137342}
   firemechanicsAudioSource: {fileID: 8382327728974137342}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -263300,12 +263300,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2184157345236526018}
   - {fileID: 8382327728974137342}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 8866856678141620376}
   - {fileID: 7969243353799712995}
   - {fileID: 5600554394952483703}
@@ -268946,13 +268946,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 5435206281183000758}
   magazineAudioSource: {fileID: 9202121766381143400}
   firemechanicsAudioSource: {fileID: 9202121766381143400}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -269010,12 +269010,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 5435206281183000758}
   - {fileID: 9202121766381143400}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 6618971053718217342}
   - {fileID: 5294483628630770792}
   - {fileID: 3292453323216034355}
@@ -285550,13 +285550,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 9163189357850048093}
   magazineAudioSource: {fileID: 1211894366563776481}
   firemechanicsAudioSource: {fileID: 1211894366563776481}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -285614,12 +285614,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 9163189357850048093}
   - {fileID: 1211894366563776481}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 2536702412518275060}
   - {fileID: 8380252893150910183}
   - {fileID: 403795590397745812}
@@ -300962,13 +300962,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 3320836551876254386}
   magazineAudioSource: {fileID: 7778876185135710081}
   firemechanicsAudioSource: {fileID: 7778876185135710081}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -301026,12 +301026,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 3320836551876254386}
   - {fileID: 7778876185135710081}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 3593890445848975517}
   - {fileID: 3769712959344331799}
   - {fileID: 7813545447806446453}
@@ -301679,13 +301679,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 1975994919481560474}
   magazineAudioSource: {fileID: 5348567100913832771}
   firemechanicsAudioSource: {fileID: 5348567100913832771}
-  FireSound: {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
+  FireSound: {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -301743,12 +301743,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 1975994919481560474}
   - {fileID: 5348567100913832771}
-  - {fileID: 8300000, guid: 23e52739dcb050446b734d430416e218, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: bab158fd73b28864f952d5728859093e, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 7557012285186712680}
   - {fileID: 5858165438149366991}
   - {fileID: 4342488194499353122}
@@ -302456,13 +302456,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2651958603890921054}
   magazineAudioSource: {fileID: 4284844244452377697}
   firemechanicsAudioSource: {fileID: 4284844244452377697}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -302520,12 +302520,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2651958603890921054}
   - {fileID: 4284844244452377697}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 8235095279310402382}
   - {fileID: 3231170515563911122}
   - {fileID: 476238170413116402}
@@ -308757,13 +308757,13 @@ MonoBehaviour:
   barrelAudioSource: {fileID: 2173012000371308839}
   magazineAudioSource: {fileID: 1440791502573499727}
   firemechanicsAudioSource: {fileID: 1440791502573499727}
-  FireSound: {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
+  FireSound: {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
   SpeedOfSound: 343
-  EmptyFireSound: {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  magpullSound: {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  maginsertSound: {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  slideBackSound: {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  slideForwardSound: {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  EmptyFireSound: {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  magpullSound: {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  maginsertSound: {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  slideBackSound: {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  slideForwardSound: {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   hapticFeedback: 0
   hapticFeedbackDuration: 0.1
   hapticFeedbackAmplitude: 1
@@ -308821,12 +308821,12 @@ MonoBehaviour:
   - {fileID: 4511245588656982127}
   - {fileID: 2173012000371308839}
   - {fileID: 1440791502573499727}
-  - {fileID: 8300000, guid: e3663c524fffb39448e0039a4275fa22, type: 3}
-  - {fileID: 8300000, guid: d51d1776867de144280b8792e85510ea, type: 3}
-  - {fileID: 8300000, guid: 877625d5ca9b541468a4f181bfc309f3, type: 3}
-  - {fileID: 8300000, guid: 75673a11f897e9440912237daa61cb88, type: 3}
-  - {fileID: 8300000, guid: b5141e51ddf4d694c89e9645a9f22a9d, type: 3}
-  - {fileID: 8300000, guid: 4a50b9184243cbb40a2c39b1cfbe7cbc, type: 3}
+  - {fileID: 8300000, guid: 05b647c22aaf984449157dff25041c9d, type: 3}
+  - {fileID: 8300000, guid: 573cd8a18ad908a4792b73b39909134b, type: 3}
+  - {fileID: 8300000, guid: b2ac2ea04e108604691242c5bf37392b, type: 3}
+  - {fileID: 8300000, guid: f9a3fc23c0bd25540b5d6eb48caa4a52, type: 3}
+  - {fileID: 8300000, guid: eeebf94a306e3bf4e8beaad64c497ef0, type: 3}
+  - {fileID: 8300000, guid: 0e88f06ec806d0449a6506d333f1a93f, type: 3}
   - {fileID: 6338716253737110785}
   - {fileID: 3247329518842906619}
   - {fileID: 3830716647054589786}

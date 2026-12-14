@@ -4,10 +4,10 @@ using UnityEngine;
 // Renders a stow layout's pockets to the manager's Preview Image, using UCS_PoolIconBaker's camera. Seen from behind and a
 // little above, so the player's right is on the right of the picture.
 // The Bake Preview button on a PlayerStowPointManager's inspector calls Bake (by reflection, from the stow package), or
-// Tools/Combat System/Bake All Stow Layout Previews does every layout in the open scene.
+// Tools/UCS/Bake All Stow Layout Previews does every layout in the open scene.
 public static class UCS_StowLayoutPreviewBaker
 {
-    [MenuItem("Tools/Combat System/Bake All Stow Layout Previews")]
+    [MenuItem("Tools/UCS/Bake All Stow Layout Previews")]
     private static void BakeAll()
     {
         int baked = 0;

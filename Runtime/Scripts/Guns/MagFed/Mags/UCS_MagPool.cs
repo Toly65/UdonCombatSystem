@@ -117,12 +117,18 @@ public class UCS_MagPool : UdonSharpBehaviour
         return magTypeId;
     }
 
+    // null when the map doesn't use an ammo inventory for this mag type
+    public UCS_AmmoInventory GetAmmoInventory()
+    {
+        return ammoInventory;
+    }
+
     public int GetMaxAmmo()
     {
         return Mathf.Max(1, maxAmmo);
     }
 
-    private string GetResolvedAmmoInventoryTypeId()
+    public string GetResolvedAmmoInventoryTypeId()
     {
         if (!string.IsNullOrEmpty(ammoInventoryTypeId))
         {
@@ -179,6 +185,19 @@ public class UCS_MagPool : UdonSharpBehaviour
         return null;
     }
 
+    /// <summary>Returns every mag currently in use to the pool (e.g. at round end).</summary>
+    public void ReturnAllMags()
+    {
+        CachePoolMags();
+        if (cachedMags == null) return;
+
+        for (int i = 0; i < cachedMags.Length; i++)
+        {
+            UCS_Mag mag = cachedMags[i];
+            if (mag != null && mag.IsInUse()) ReturnMagToPool(mag);
+        }
+    }
+
     public void ReturnMagToPool(GameObject mag)
     {
         if (mag == null)
@@ -219,7 +238,7 @@ public class UCS_MagPool : UdonSharpBehaviour
             int magAmmo = Mathf.Max(0, mag.GetCurrentAmmo());
             if (magAmmo > 0)
             {
-                ammoInventory.AddAmmo(mag.GetMagTypeId(), magAmmo);
+                ammoInventory.AddAmmo(GetResolvedAmmoInventoryTypeId(), magAmmo);
             }
         }
 
@@ -239,7 +258,8 @@ public class UCS_MagPool : UdonSharpBehaviour
         return SpawnMagWithAmmo(GetMaxAmmo(), false, null, owner);
     }
 
-    public GameObject AcquireMagWithInventory()
+    // Fills from the ammo inventory (a full mag when there is none). Null when the reserve is empty.
+    public GameObject AcquireMagWithInventory(VRCPlayerApi owner)
     {
         int ammoToLoad = GetMaxAmmo();
 
@@ -247,9 +267,13 @@ public class UCS_MagPool : UdonSharpBehaviour
         {
             string inventoryTypeId = GetResolvedAmmoInventoryTypeId();
             ammoToLoad = Mathf.Min(GetMaxAmmo(), Mathf.Max(0, ammoInventory.GetAmmoCount(inventoryTypeId)));
+            if (ammoToLoad <= 0)
+            {
+                return null;
+            }
         }
 
-        return SpawnMagWithAmmo(ammoToLoad, true, ammoInventory, null);
+        return SpawnMagWithAmmo(ammoToLoad, true, ammoInventory, owner);
     }
 
     public GameObject AcquireMagWithAmmo(int ammoCount)

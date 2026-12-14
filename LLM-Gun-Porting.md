@@ -10,7 +10,6 @@ Read this before touching anything; it will save you most of the measuring and d
 |---|---|---|
 | **MCP for Blender** (Blender side addon + MCP server) | `uvx mcp-for-blender install-addon`, then in Blender: Preferences > Add-ons > enable "Blender MCP", Start MCP Server. Add the `blender` MCP server to the agent. | `get_addon_status` returns `up_to_date: true` |
 | **MCP for Unity** (CoplayDev) | Unity package `com.coplaydev.unity-mcp` (`https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`, already in this project's manifest). Window > MCP for Unity, start the bridge, add the `UnityMCP` server to the agent. | `execute_code` with `return Application.unityVersion;` works |
-| Animator As Code v1 | Only needed if you regenerate animators with the UCS Animator Creator Tool. Not needed for the clip-retarget route below. | |
 
 Tool notes:
 - `manage_prefabs` and some other UnityMCP tools force an `Assets/` prefix, so they cannot open
@@ -149,16 +148,15 @@ charging-handle rear tab centre, handguard extents, ejection port extents.
      Keep `magTypeId` the same as the M4 (`m4Rifle`) for STANAG guns so mags interchange; give it a new id
      for a different magazine family.
    - **Re-read positions after `SaveAsPrefabAsset`.** One edit (`Bullet`) silently didn't persist on the first save.
-5. **Animations: retarget the template *clips*, then build the controller with the UCS Animator Creator Tool.**
+5. **Animations: retarget the template *clips*, then build the controller with the UCS Gun Animator Generator.**
    **Never copy a shipped `.controller`; always generate.** Controllers drift from the generator: until
    2026-10-11 `M4.controller` was stale output (`IsFiring` as a Bool while the scripts call `SetTrigger`,
    so the FireCycle layer never returned to idle and pinned the bolt forward: no lock-back, no racking).
    The first HK416 port copied it and shipped broken. M4 has since been regenerated with the tool.
-   To regenerate an existing controller in place (keeping its GUID so prefabs stay wired): generate into a
-   temp controller, copy the temp file's contents over the old `.controller` file (keep the old `.meta`),
-   fix `m_Name`, `ImportAsset(ForceUpdate)`, delete the temp.
-   The tool lives at `Assets/Toly65/UCS animator creator Tool/Editor/GunSlideAnimatorGeneratorEditor.cs`
-   (`Tools > Gun Slide > Animator Generator`, needs Animator As Code v1).
+   To regenerate an existing controller, run the generator on it directly: it replaces only the generated
+   layers (and any `GunSlide__*` layers from the old Animator As Code tool), so the GUID and prefab wiring stay.
+   The tool is `Editor/UCS_GunAnimatorGenerator.cs` in this package (`Tools > UCS > Gun Animator Generator`).
+   It has no dependencies beyond Unity.
 
    5a. Copy the clips that reference moved parts (`Charging handle`, `Fire`, `SlideMovingBack`,
    `SlideMovingForward`, `SlideRear`, `slideForward`). Reuse `EnableBullet`/`DisableBullet` as-is.
@@ -174,21 +172,21 @@ charging-handle rear tab centre, handguard extents, ejection port extents.
    `execute_code` call**, then assign it to the `Gun+animator` Animator in the prefab in a *second* call.
    Doing both in one call saves a null reference. If the instance still reads null, `ImportAsset(prefab, ForceUpdate)`.
 
-   5c. Run the tool headless via reflection. `Generate(bool showDoneDialog = true)` takes `false` so the
-   "Done" modal doesn't block the editor:
+   5c. Run the generator headless. `UCS_GunAnimatorGenerator.Generate(AnimatorController, Config)` is public
+   and static, shows no dialogs, and throws if a required clip is missing. From `execute_code` (which cannot
+   see the type at compile time) reach it via reflection:
    ```csharp
-   var t = AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType("GunSlideAnimatorGeneratorEditor")).First(x => x != null);
-   var tool = ScriptableObject.CreateInstance(t);
-   void F(string n, object v) => t.GetField(n, BindingFlags.NonPublic | BindingFlags.Instance).SetValue(tool, v);
-   F("gunAnimator", anim); F("animatorRoot", anim.transform); F("assetContainer", ctrl);
-   F("clipSlideMovingBack", movingBack); F("clipSlideFullyRear", rear); F("clipSlideLockedBack", rear);
-   F("clipSlideReturning", movingForward);   // M4 "SlideMovingForward": forward->rear + round feeding up from the mag
-   F("clipSlideForward", forward);
-   F("includeChargeHandleLayer", true); F("clipChargeHandleMotion", chargingHandle);   // AR style
-   F("clipFireCycle", fire); F("clipFireCycleLock", rear);
-   F("clipBulletEnable", enableBullet); F("clipBulletDisable", disableBullet);
-   t.GetMethod("Generate", BindingFlags.NonPublic | BindingFlags.Instance).Invoke(tool, new object[]{ false });
-   UnityEngine.Object.DestroyImmediate(tool);
+   var t = AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType("UCS_GunAnimatorGenerator")).First(x => x != null);
+   var cfgT = t.GetNestedType("Config");
+   var c = Activator.CreateInstance(cfgT);
+   void F(string n, object v) => cfgT.GetField(n).SetValue(c, v);
+   F("slideMovingBack", movingBack); F("slideFullyRear", rear); F("slideLockedBack", rear);
+   F("slideReturning", movingForward);   // M4 "SlideMovingForward": forward->rear + round feeding up from the mag
+   F("slideForward", forward);
+   F("includeChargeHandleLayer", true); F("chargeHandleMotion", chargingHandle);   // AR style
+   F("fireCycle", fire); F("fireCycleLock", rear);
+   F("bulletEnable", enableBullet); F("bulletDisable", disableBullet);
+   t.GetMethod("Generate", new[] { typeof(UnityEditor.Animations.AnimatorController), cfgT }).Invoke(null, new object[] { ctrl, c });
    ```
    Expect params `SlideStretch:Float, SlideLocked:Bool, IsFiring:Trigger, IsFiringLock:Bool, BulletVisible:Bool`.
 
@@ -218,7 +216,7 @@ charging-handle rear tab centre, handguard extents, ejection port extents.
    Simulated mode also needs two children on the gun root, cloned from a gun that already has them
    (`Assets/Toly65/Udon Matchmaking Framework/Prefabs/MatchmakingSystemTest.prefab` -> `M4 (1)`):
    `BulletTracer` (LineRenderer, -> `TracerTemplate`) and `BulletAudio` (AudioSource + VRC Spatial Audio,
-   -> `BulletAudioTemplate`). Copy `SurfaceImpactSounds` (3) and `WhizzSounds` (4), gravity 1,
+   -> `BulletAudioTemplate`). Copy `SurfaceImpactSounds` (6) and `WhizzSounds` (4), gravity 1,
    lifetime 3, max in flight 32, tracer every 3rd round, 6 voices, whizz radius 2.5 from the same gun.
    If you earlier copied scene refs from a Raycast gun, revert the instance's `SurfaceImpactSounds` /
    `WhizzSounds` overrides, or they stay empty. Verify: after a burst the gun root has 32 + 1
