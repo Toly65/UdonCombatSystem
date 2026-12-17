@@ -4,6 +4,21 @@ All notable changes to the Udon Combat System package.
 
 ## [Unreleased]
 
+## [2.5.1] - 2026-12-17
+
+### Changed
+- Arcade gun animation setup is now four clip slots in the `UCS_ArcadeGun` inspector (Idle, Fire, Fire Empty, Reload) instead of a hand-built state machine.
+  - **Create Arcade Animator** makes an override of the shared template `Runtime/Guns/Arcade/UCS_ArcadeTemplate.controller`. Clips are borrowed from the gun's previous controller where state names match.
+  - The reload has its own animator state, driven on every client (late joiners included) by `IsReloading`, and the reload clip is stretched to fit `Reload Time` (`ReloadSpeed`).
+- The arcade example prefabs use new animators, `Runtime/Guns/G17/G17 Arcade Animator` and `Runtime/Guns/M4/M4 Arcade Animator`. The 2.5.0 controllers `G17 Arcade.controller` and `M4 Arcade.controller` are no longer used; if your own arcade gun used one, click **Create Arcade Animator** on it.
+
+### Added
+- Example reload animations for the arcade G17 and M4 (`Runtime/Guns/G17/Reload.anim`, `Runtime/Guns/M4/Reload.anim`).
+- Left-handed arcade reloads: an optional **Reload (Left Hand)** slot plays when a VR player holds the gun in the left hand (`LeftHanded`). **Create Mirrored** generates it from the right-hand clip; left empty, the normal reload plays. Both examples ship with mirrored clips (`Reload Left.anim`).
+
+### Removed
+- `UCS_ArcadeGun`'s **Reload Animation** field, which needed an animator state named after the clip. Use the Reload slot instead.
+
 ## [2.5.0] - 2026-12-14
 
 ### Changed

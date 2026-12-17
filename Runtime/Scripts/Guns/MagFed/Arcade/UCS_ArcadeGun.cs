@@ -18,17 +18,26 @@ public enum UCS_ArcadeReloadGesture
 //  - VR: optionally point the gun down and/or up for a moment.
 //  - Both: optionally reload by itself when empty (base "Auto Reload" setting).
 //
-// Animator contract (see Runtime/Guns/*/Arcade *.controller):
-//  - Trigger "IsFiring":    one-shot fire cycle.
+// Animator contract (Runtime/Guns/Arcade/UCS_ArcadeTemplate.controller; guns use an
+// AnimatorOverrideController of it, built from the inspector's four clip slots):
+//  - Trigger "IsFiring":     one-shot fire cycle.
 //  - Bool    "IsFiringLock": fire-to-empty, held (slide locked back) until the reload completes.
+//  - Bool    "IsReloading":  true on every client for the length of the reload.
+//  - Float   "ReloadSpeed":  reload clip length / ReloadTime, so the clip always fits the reload.
+//  - Bool    "LeftHanded":   set with IsReloading; true when the holder's gun hand is the left one,
+//                            so the template plays the (mirrored) left-hand reload clip.
 //  - Bool    "BulletVisible": optional, mirrors the chamber state.
-// FireGun (base) sets IsFiring / IsFiringLock on every client. The reload clears IsFiringLock
-// on every client via SetChamberLoaded -> UpdateBulletVisibility(true).
+// Every parameter is optional: only the ones the controller has are written.
+// FireGun (base) sets IsFiring / IsFiringLock on every client. The reload start is broadcast
+// (NetworkedReloadStarted / NetworkedReloadStartedLeft, since the hand is only known
+// to the holder); its end reaches every client through SetChamberLoaded ->
+// UpdateBulletVisibility(true), and late joiners through OnDeserialization.
 [UdonBehaviourSyncMode(BehaviourSyncMode.Manual)]
 public class UCS_ArcadeGun : UCS_MagFedGun
 {
-    [Tooltip("Optional one-shot animator state played on every client when a reload starts. Leave empty for guns that only have fire / fire-to-empty animations.")]
-    [SerializeField] private AnimationClip reloadAnimation;
+    // Length of the reload clip in the gun's arcade animator, written by the inspector
+    // (UCS_ArcadeGunEditor) so the clip can be stretched to ReloadTime. 0 = play at normal speed.
+    [SerializeField, HideInInspector] private float reloadClipLength = 0f;
     [Tooltip("The pickup that holds this gun (Primary Grip). Used for ownership and to know who holds it.")]
     [SerializeField] private VRC_Pickup gunPickup;
 
@@ -45,8 +54,14 @@ public class UCS_ArcadeGun : UCS_MagFedGun
 
     int ParamIsFiringLock = Animator.StringToHash("IsFiringLock");
     int ParamBulletVisible = Animator.StringToHash("BulletVisible");
+    int ParamIsReloading = Animator.StringToHash("IsReloading");
+    int ParamReloadSpeed = Animator.StringToHash("ReloadSpeed");
+    int ParamLeftHanded = Animator.StringToHash("LeftHanded");
     private bool hasBulletVisibleParam;
     private bool hasFiringLockParam;
+    private bool hasIsReloadingParam;
+    private bool hasReloadSpeedParam;
+    private bool hasLeftHandedParam;
 
     private bool inputPolling = false;
     private bool gestureArmed = true;
@@ -75,6 +90,9 @@ public class UCS_ArcadeGun : UCS_MagFedGun
             {
                 if (p.nameHash == ParamBulletVisible) hasBulletVisibleParam = true;
                 if (p.nameHash == ParamIsFiringLock) hasFiringLockParam = true;
+                if (p.nameHash == ParamIsReloading) hasIsReloadingParam = true;
+                if (p.nameHash == ParamReloadSpeed) hasReloadSpeedParam = true;
+                if (p.nameHash == ParamLeftHanded) hasLeftHandedParam = true;
             }
         }
 
@@ -193,18 +211,59 @@ public class UCS_ArcadeGun : UCS_MagFedGun
     {
         // runs on the owner (StartReload); broadcast the cosmetic part to everyone
         RequestSerialization();
-        SendCustomNetworkEvent(VRC.Udon.Common.Interfaces.NetworkEventTarget.All, nameof(NetworkedReloadStarted));
+        // only the holder knows which hand the gun is in, so it picks the event
+        bool leftHand = gunPickup != null && gunPickup.currentHand == VRC_Pickup.PickupHand.Left;
+        SendCustomNetworkEvent(VRC.Udon.Common.Interfaces.NetworkEventTarget.All, leftHand ? nameof(NetworkedReloadStartedLeft) : nameof(NetworkedReloadStarted));
         SendCustomEventDelayedSeconds(nameof(CompleteReload), ReloadTime);
     }
 
     public void NetworkedReloadStarted()
     {
+        StartReloadEffects(false);
+    }
+
+    public void NetworkedReloadStartedLeft()
+    {
+        StartReloadEffects(true);
+    }
+
+    private void StartReloadEffects(bool leftHand)
+    {
         PullMagazine();
         SendCustomEventDelayedSeconds(nameof(_PlayMagInsert), ReloadTime * 0.5f);
 
-        if (GunAnimator != null && reloadAnimation != null)
+        if (GunAnimator != null && hasLeftHandedParam)
         {
-            GunAnimator.Play(reloadAnimation.name);
+            GunAnimator.SetBool(ParamLeftHanded, leftHand);
+        }
+        SetAnimatorReloading(true);
+    }
+
+    private void SetAnimatorReloading(bool reloading)
+    {
+        if (GunAnimator == null)
+        {
+            return;
+        }
+
+        if (reloading && hasReloadSpeedParam)
+        {
+            float speed = reloadClipLength > 0f && ReloadTime > 0f ? reloadClipLength / ReloadTime : 1f;
+            GunAnimator.SetFloat(ParamReloadSpeed, speed);
+        }
+
+        if (hasIsReloadingParam)
+        {
+            GunAnimator.SetBool(ParamIsReloading, reloading);
+        }
+    }
+
+    public override void OnDeserialization()
+    {
+        // late joiners and dropped events: follow the synced reload flag
+        if (GunAnimator != null && hasIsReloadingParam && GunAnimator.GetBool(ParamIsReloading) != isReloading)
+        {
+            SetAnimatorReloading(isReloading);
         }
     }
 
@@ -236,10 +295,11 @@ public class UCS_ArcadeGun : UCS_MagFedGun
             GunAnimator.SetBool(ParamBulletVisible, visible);
         }
 
-        // a freshly chambered round ends the fire-to-empty pose on every client
-        if (visible && hasFiringLockParam)
+        // a freshly chambered round ends the fire-to-empty pose and the reload on every client
+        if (visible)
         {
-            GunAnimator.SetBool(ParamIsFiringLock, false);
+            if (hasFiringLockParam) GunAnimator.SetBool(ParamIsFiringLock, false);
+            if (hasIsReloadingParam) GunAnimator.SetBool(ParamIsReloading, false);
         }
     }
 

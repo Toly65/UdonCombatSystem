@@ -1,7 +1,7 @@
 {
   "name": "com.toly65.udon-combat-system",
   "displayName": "Udon Combat System",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "description": "A combat system for VRChat's Udon",
   "license": "MIT",
   "unity": "2022.3",

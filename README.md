@@ -33,7 +33,7 @@ The Udon Combat System lets players:
 - VR: optionally point the gun down, up, or either way for a moment (`VR Reload Gesture`).
 - Both: optionally reload by itself when empty (`Auto Reload`).
 
-Animation is just a fire cycle and a fire-to-empty pose (`IsFiring` trigger, `IsFiringLock` bool). Prefabs: `Prefabs/Guns/G17 Arcade setup.prefab` (one-handed) and `Prefabs/Guns/M4 Arcade setup.prefab` (two-handed).
+Animation is four clips (Idle, Fire, Fire Empty, Reload) dropped into slots in the gun's inspector; a shared template animator does the rest, and the reload clip is fitted to the reload time. Prefabs: `Prefabs/Guns/G17 Arcade setup.prefab` (one-handed) and `Prefabs/Guns/M4 Arcade setup.prefab` (two-handed).
 
 **Complex Gun** (`UCS_ComplexGun`) — Boneworks/Bonelab-style VR-physical reload. Players manually:
 - Eject the magazine from the gun.
